@@ -31,6 +31,8 @@ Most handouts are currently in Italian (marked **IT**). English versions will re
 |:--------|:--------:|
 | [Modeling sound, part 1](modeling_sound_part_1.pdf) | IT |
 | [Modeling sound, part 2](modeling_sound_part_2.pdf) | IT |
+| [Modal Synthesis (intro)](modal_synthesis.pdf) | IT |
+| [Granular Synthesis (intro)](granular_synthesis.pdf)| IT |
 
 ## Processing and effects
 
