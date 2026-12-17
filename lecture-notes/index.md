@@ -42,6 +42,7 @@ Most handouts are currently in Italian (marked **IT**). English versions will re
 | [Discrete convolution](convolution.pdf) | IT |
 | [Digital reverberation](digital_reverberation.pdf) | IT |
 | [Dynamics processors](dynamics_processors.pdf) | IT |
+| [Z-Transform](z-transform.pdf) | IT |
 
 ## Space
 
